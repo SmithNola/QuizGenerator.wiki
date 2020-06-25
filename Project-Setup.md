@@ -39,3 +39,7 @@
       4. Select OK
       5. See [link](https://www.jetbrains.com/help/idea/javafx.html#vm-options) for an example
 6. *Run App*
+
+## B: Maven Setup
+
+* *TO-DO*
