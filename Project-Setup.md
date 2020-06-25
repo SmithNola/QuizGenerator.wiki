@@ -34,7 +34,7 @@
 
    2. Without `module-info`
       1. Select Run > Edit Configuration
-      2. In the `VM options` field, specify: `--module-path %PATH_TO_FX% --add-modules javafx.controls,javafx.fxml`, where `%PATH_TO_FX%` should be replaced by the file location of your `javafx-sdk-11/lib` folder
+      2. In the `VM options` field, add: `--module-path %PATH_TO_FX% --add-modules javafx.controls,javafx.fxml`, where `%PATH_TO_FX%` should be replaced by the file location of your `javafx-sdk-11/lib` folder
       3. Add `--add-exports javafx.graphics/com.sun.javafx.sg.prism=ALL-UNNAMED`
       4. Select OK
       5. See [link](https://www.jetbrains.com/help/idea/javafx.html#vm-options) for an example
